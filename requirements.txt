@@ -1,2 +1,2 @@
-plotly==7.1.0
+plotly==7.2.0
 streamlit==1.67.0
